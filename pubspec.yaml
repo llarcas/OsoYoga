@@ -1,0 +1,40 @@
+name: oso_yoga_wardrobe
+description: App para gestionar tu armario y crear outfits.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.1
+
+  # Local database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Image picker
+  image_picker: ^1.0.7
+
+  # UI extras
+  flutter_staggered_grid_view: ^0.7.0
+  cached_network_image: ^3.3.1
+  flutter_colorpicker: ^1.0.3
+  google_fonts: ^6.1.0
+  flutter_slidable: ^3.0.1
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
